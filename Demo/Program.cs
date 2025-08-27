@@ -23,6 +23,7 @@ namespace Demo
 
         static void Main(string[] args)
         {
+
             #region Implicitly Typed Local Variable [Var - Dynamic]
             #region Var
 
